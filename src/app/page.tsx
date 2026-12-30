@@ -9,8 +9,8 @@ export default function Home() {
     <>
       <header className="wrap bar">
         <nav aria-label="Main">
-          <a href="#work">Work</a>
-          <a href="#path">Path</a>
+          <a href="#work">Projects</a>
+          <a href="#path">Experience</a>
           <a href="#contact">Contact</a>
         </nav>
         <div>
@@ -37,8 +37,7 @@ export default function Home() {
           </div>
           <div className="intro">
             <p>
-              Cybersecurity graduate looking for a first full-time role in security operations or IT
-              security.
+              Cybersecurity graduate looking for a full-time role in security operations or IT security.
             </p>
             <a className="btn" href={site.resume}>
               View résumé
@@ -48,13 +47,13 @@ export default function Home() {
 
         <section className="wrap about" aria-label="About">
           <p className="say">
-            I learn by building things and taking them apart. At university I wrote Capture the Flag
-            challenges and built a system that listens for hidden voice triggers. I’ve also
-            supported IT infrastructure as an intern and taken on contract work in malware analysis.
+            I learn by building things and taking them apart. At Holy Angel University I wrote Capture
+            the Flag challenges and built a system that listens for hidden voice triggers. I’ve also
+            worked as an IT infrastructure intern and taken on contract work in cybersecurity research.
           </p>
           <p className="quiet">
-            I live in Nueva Ecija, Philippines. I’m open to on-site, hybrid or remote work, and
-            willing to relocate.
+            I was a Dean’s Lister from 2022 to 2025. I live in Nueva Ecija, Philippines, and I’m open
+            to on-site, hybrid or remote work. I’m willing to relocate.
           </p>
         </section>
 
@@ -62,14 +61,14 @@ export default function Home() {
           <SoundBars />
           <h2>Detecting dormant threats in voice assistants</h2>
           <p>
-            My university capstone, 2025 to 2026: a Raspberry Pi monitor that looks for suspicious
-            voice triggers. The drawing shows the idea, with one trigger standing out from ordinary
-            sound.
+            My university capstone, 2025 to 2026. It runs on a Raspberry Pi 4, uses TensorFlow Lite to
+            detect suspicious voice triggers, and logs them for investigation. The illustration
+            shows one trigger standing out from ordinary sound.
           </p>
         </section>
 
         <section className="wrap work" id="work">
-          <h2>Recent work</h2>
+          <h2>Recent projects</h2>
           <div className="lead">
             {leadProjects.map((project) => (
               <div key={project.name}>
@@ -79,21 +78,21 @@ export default function Home() {
             ))}
           </div>
           <p className="also">
-            I’ve also made a <b>notary paperwork demo</b> for law firms, a <b>personal assistant</b>{' '}
-            that runs on my own home server, a <b>budget tracker</b>, a <b>social post maker</b>, a{' '}
-            <b>cinematographer’s portfolio</b>, and short <b>product and explainer videos</b>.
+            I’ve also made a <b>personal assistant</b> that runs on my own home server, a{' '}
+            <b>budget tracker</b>, a <b>social post maker</b>, a <b>cinematographer’s portfolio</b>,
+            and short <b>product and explainer videos</b>.
           </p>
         </section>
 
         <section className="wrap tools">
-          <h2>Security tools you can try</h2>
+          <h2>Security tools I’ve built</h2>
           <ToolPicker />
         </section>
 
         <section className="wrap time" id="path">
-          <h2>How I got here</h2>
+          <h2>Experience and certificates</h2>
           <p className="quiet">
-            My work, studies and main certificates, placed on the dates they happened.
+            My work, studies and main certificates, by date.
           </p>
           <Timeline />
           <div className="key">

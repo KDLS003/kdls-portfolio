@@ -9,15 +9,21 @@ export const site = {
   credly: 'https://www.credly.com/users/kenneth-david-santos',
 }
 
-// The two projects shown in large type. The rest are named in a sentence in page.tsx.
+// The projects shown in large type. The rest are named in a sentence in page.tsx.
 export const leadProjects = [
   {
     name: 'Device activity monitoring',
-    summary: 'Helps IT teams see activity on the computers they manage.',
+    summary:
+      'The largest system I’ve built. It lets an organization monitor its Windows computers through an installed agent and a web dashboard, and it is now in a small pilot. The monitoring is visible to the people using the computers, not hidden.',
+  },
+  {
+    name: 'USB forensic tool',
+    summary:
+      'A USB tool I built for authorized security investigations. It collects forensic evidence from Windows computers. I’ve trained people to use it, and it has been tested with government stakeholders.',
   },
   {
     name: 'Candidate research platform',
-    summary: 'Organises public information for background research in hiring.',
+    summary: 'Built to organize public information for background research in hiring.',
   },
 ]
 
@@ -34,7 +40,7 @@ export type Tool = {
 export const tools: Tool[] = [
   {
     name: 'WiFi Sentinel',
-    summary: 'Tests wireless security in authorised labs.',
+    summary: 'Tests wireless security in authorized labs.',
     href: 'https://github.com/KDLS003/Wifi_Sentinel',
     image: '/images/wifi-sentinel.webp',
     width: 962,
@@ -70,8 +76,6 @@ export type Milestone = {
   /** Leave out for certificates. Use 'present' for current work. */
   end?: string
   badge?: string
-  /** The exact start is not known, so the bar fades in. */
-  softStart?: boolean
 }
 
 // Keep these in date order.
@@ -113,20 +117,19 @@ export const milestones: Milestone[] = [
     end: '2026-04-01',
   },
   {
-    name: 'Contract security work',
-    when: '2026 to present',
-    start: '2026-01-01',
-    end: 'present',
-    softStart: true,
-  },
-  {
-    name: 'Fortinet Certified Fundamentals',
+    name: 'Fortinet Certified Fundamentals Cybersecurity',
     when: 'Feb 2026',
     start: '2026-02-27',
     badge: '24e3ffaf-25d9-46c4-b91e-1bf4c71c7ebf',
   },
   {
-    name: 'Fortinet Certified Associate',
+    name: 'Cybersecurity Researcher, contract',
+    when: 'Mar 2026 to present',
+    start: '2026-03-01',
+    end: 'present',
+  },
+  {
+    name: 'Fortinet Certified Associate Cybersecurity',
     when: 'Mar 2026',
     start: '2026-03-12',
     badge: '488dbcdd-4d7c-4112-b77f-b38027c6c297',
@@ -141,19 +144,19 @@ export const milestones: Milestone[] = [
 
 export const details = [
   {
-    title: 'Contract security work',
-    text: 'I build data-collection tools and analyse malware for a private client, under NDA.',
+    title: 'Cybersecurity research, contract',
+    text: 'I build and demonstrate forensic collection tools and train the people who use them, for a private client under NDA.',
   },
   {
     title: 'Adventus IT Services, Makati',
-    text: 'As an infrastructure intern I supported security reporting, network lab setup and endpoint protection.',
+    text: 'As an infrastructure intern I prepared Action1 and KnowBe4 reports, helped plan and test a small VLAN lab, and observed a CrowdStrike Falcon rollout.',
   },
   {
     title: 'Cyber Security Intelligence Alliance',
-    text: 'As an officer I ran workshops for students and designed Capture the Flag challenges.',
+    text: 'As an officer I coordinated workshops for students and designed Capture the Flag challenges.',
   },
   {
-    title: 'Tools I use',
-    text: 'Wireshark, Nmap, Nessus, Burp Suite, Metasploit, FortiGate, CrowdStrike Falcon, Python, Linux and Git.',
+    title: 'Tools I’ve worked with',
+    text: 'Wireshark, Nmap, Nessus, Burp Suite, Metasploit, FortiGate, PowerShell, C#, Python, TypeScript, Linux and Git.',
   },
 ]

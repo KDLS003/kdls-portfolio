@@ -7,7 +7,7 @@ const familjen = Familjen_Grotesk({ subsets: ['latin'], variable: '--font-familj
 
 const title = 'Kenneth Santos, cybersecurity graduate'
 const description =
-  'Kenneth Santos is a cybersecurity graduate looking for a first full-time role in security operations or IT security.'
+  'Kenneth Santos is a cybersecurity graduate looking for a full-time role in security operations or IT security.'
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),

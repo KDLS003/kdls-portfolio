@@ -49,7 +49,7 @@ export default function Timeline() {
                 )}{' '}
                 <small>{item.when}</small>
               </span>
-              <span className={item.softStart ? 'mark soft' : 'mark'} />
+              <span className="mark" />
             </li>
           )
         })}

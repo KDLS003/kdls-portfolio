@@ -240,8 +240,10 @@ ol {
 }
 
 .lead p {
-  margin-top: 12px;
+  margin-top: 14px;
+  max-width: 54ch;
   font-size: 1.2rem;
+  line-height: 1.45;
   color: var(--quiet);
 }
 
@@ -377,10 +379,6 @@ ol {
   width: calc(var(--width) * 1%);
   transform: translateY(-50%);
   background: var(--ink);
-}
-
-.chart .mark.soft {
-  background: linear-gradient(90deg, transparent, var(--ink) 34%);
 }
 
 .chart .cert .mark {
@@ -608,5 +606,12 @@ ol {
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
+  }
+}
+
+/* The footer repeats these links, so phones can do without them up here. */
+@media (max-width: 480px) {
+  .bar > div {
+    display: none;
   }
 }
