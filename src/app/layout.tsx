@@ -1,26 +1,27 @@
 import type { Metadata } from 'next'
-import { Inter } from 'next/font/google'
+import { Familjen_Grotesk } from 'next/font/google'
+import { site } from '../lib/content'
 import './globals.css'
 
-const inter = Inter({ subsets: ['latin'] })
+const familjen = Familjen_Grotesk({ subsets: ['latin'], variable: '--font-familjen' })
+
+const title = 'Kenneth Santos, cybersecurity graduate'
+const description =
+  'Kenneth Santos is a cybersecurity graduate looking for a first full-time role in security operations or IT security.'
 
 export const metadata: Metadata = {
-  title: 'KDLS Portfolio',
-  description: 'KDLS Portfolio showcasing projects, certifications, and skills',
+  metadataBase: new URL(site.url),
+  title,
+  description,
+  alternates: { canonical: '/' },
+  openGraph: { title, description, url: '/', type: 'website', siteName: 'Kenneth Santos' },
+  twitter: { card: 'summary_large_image', title, description },
 }
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode
-}) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className="dark">
-      <body className={inter.className}>
-        <main className="min-h-screen">
-          {children}
-        </main>
-      </body>
+    <html lang="en" className={familjen.variable} data-scroll-behavior="smooth">
+      <body>{children}</body>
     </html>
   )
-} 
+}
